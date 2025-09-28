@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlphaLane Homepage</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Charm:wght@400;700&family=Kdam+Thmor+Pro&family=Kite+One&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="images/logoImg.png" alt="Business logo">
+            <span class="businessName">ALPHA<span style="color: #E96C1D; font-weight: bolder;">LANE</span>
+        </a>
+        <div class="hamburgerToggle" id="toggle">
+            <i class="fa fa-bars"></i>
+        </div>
+        <nav class="navbar" id="navbar">
+            <a href="#hero">Home</a>
+            <a href="#services">Services</a>
+            <a href="#vehicles">Vehicles</a>
+            <a href="#about">About Us</a>
+            <a href="#track">Track & Trace</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="heroContent">
+            <h1>ALPHA<span style="color: #E96C1D; font-weight: bolder;">LANE</span></h1>
+            <p>Welcome to Alphalane!<br> Bridging East and West through smart logistics,<br> We move your goods across the continent.<span style="color: #457B9D; font-weight: bolder;"> Hit us up!</span> </p>
+            <a href="#services" class="btn">Read more</a>
+        </div>
+    </section>
+    <div class="wordScroll">
+  <div class="scrollTrack">
+    <span>Punctuality</span>
+    <span>Sustainability</span>
+    <span>Professionalism</span>
+    <span>Punctuality</span>
+    <span>Sustainability</span>
+    <span>Professionalism</span>
+  </div>
+    </div>
+
+    <section class="services" id="services">
+        <h2>SERVICES</h2>
+        <div class="serviceGrid">
+            <article class="serviceItem">
+                <img src="images/pallet.png" alt="icon1"/>
+                <div>
+                    <h3>Pallet transport & handling</h3>
+                    <p>Safe and efficient palletized freight transport across Europe. From pickup to delivery, we ensure secure handling of your goods every step of the way.</p>
+                </div>
+            </article>
+
+            <article class="serviceItem">
+                <img src="images/warehousing.png" alt="icon2"/>
+                <div>
+                    <h3>Warehousing</h3>
+                    <p>Flexible storage solutions tailored to your needs. Our warehouses provide a secure environment with easy access and efficient stock management.</p>
+                </div>
+            </article>
+
+            <article class="serviceItem">
+                <img src="images/groupage.png" alt="icon3"/>
+                <div>
+                    <h3>Groupage shipping</h3>
+                    <p>Cost-effective transport by combining shipments from multiple clients into one load. Reduce expenses and environmental impact without compromising on speed.</p>
+                </div>
+            </article>
+
+            <article class="serviceItem">
+                <img src="images/transport.png" alt="icon4"/>
+                <div>
+                    <h3>Transport container</h3>
+                    <p>Reliable container transport for both short - and long-haul routes. We move goods safely by road, ensuring punctual deliveries and transparent tracking.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+    
+    <section class="vehicles" id="vehicles">
+        <h2>USED VEHICLES & CONTAINERS</h2>
+      <div class="sliderContainer">
+        <button class="prev" onclick="prevSlide()">&#10094;</button>
+  <div class="sliderWrapper">
+    <div class="sliderInnerContour">
+    <div class="sliderFlex">
+      <div class="sliderText">
+        <h3>1. Mercedes-Benz Actros</h3>
+        <p>This truck has been chosen after several days of deep research.</p>
+      </div>
+
+      <div class="slider">
+        <div class="slides">
+          <img class="slide displaySlide" src="images/front.jpeg" alt="front image">
+          <img class="slide" src="images/behind.jpeg" alt="behind image">
+          <img class="slide" src="images/side.jpeg" alt="side image">
+        </div>
+    </div>
+  </div>
+  </div>
+  </div>  
+
+  <button class="next" onclick="nextSlide()">&#10095;</button>
+</div>  
+    </section>
+
+    <div class="aboutWrap" id="about">
+        <h2>ABOUT US</h2>
+        <div class="aboutWrapper">
+            <div class="aboutImg">
+                <img src="images/about_img.png" alt="team image">
+            </div>
+            <div class="aboutText">
+                <p>AlphaLane is a transport company based in Netherlands, serving both local and international clients. We specialize in pallet logistics from collection at the client’s location to secure storage in our warehouse. Our groupage service allows us to combine goods from multiple clients in one trailer.</p><br>
+                <p>This approach reduces traffic and emissions while keeping costs low for our clients. We are committed to punctual deliveries, sustainable transport practices, and honest communication. At AlphaLane, we don’t just move goods: we build long-term trust through reliable, smart logistics.</p><br>
+            </div>
+        </div>
+    </div>
+    <div class="tracky" id="track">
+        <h2>TRACK & TRACE</h2>
+        <p>Stay informed about your shipments every step of the way with AlphaLane Track & Trace service. Simply enter your tracking number to get real-time updates on your goods.</p>
+        <input type="text" id="number" name="number" placeholder="COMING SOON">
+        <input type="submit" value="Submit">
+    </div>
+
+    <div class="contactForm" id="contact">
+  <h2>CONTACT US</h2>
+  <form id="contactForm" action="https://formspree.io/f/xqadnqwb" method="POST">
+    <div class="flexForm">
+      <input type="email" id="email" class="shortInput" name="email" placeholder="Email..." autocomplete="email" required>
+      <input type="tel" id="phone" class="shortInput" name="phone" placeholder="Phone number..." autocomplete="tel">
+    </div>
+    <input type="text" id="fname" name="name" class="namee" placeholder="Name..." autocomplete="name" required>
+    <textarea id="subject" name="message" class="message" placeholder="Message..." required></textarea>
+    
+    <input type="submit" value="Submit" class="submitBtn">
+    <p id="formStatus"></p>
+  </form>
+</div>
+
+    <div class="infoo">
+        <div class="infoContent">
+            <div class="infoCorner">
+                <h3><i class="fa-solid fa-phone-volume" style="color: #1d3557;"></i> +32 465 66 21 61</h3>
+            </div>
+        </div>
+        <div class="infoContent">
+             <div class="infoCorner">
+                <h3><i class="fa-solid fa-envelope" style="color: #1d3557;"></i> info@alphalane.nl</h3>
+            </div>
+        </div>
+        <div class="infoContent">
+            <div class="infoCorner">
+                <h3><i class="fa-solid fa-location-dot" style="color: #1d3557;"></i> Netherlands, Europe</h3>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+    <div class="footer-box">
+      <p>+32 465 66 21 61</p>
+      <p>info@alphalane.nl</p>
+      <p> Netherlands, Europe</p>
+    </div>
+    <div class="copyright">
+      © AlphaLane 2025 | All rights reserved
+        <p>
+
+        <a href="https://www.instagram.com/alphalane.nl?igsh=MTdkbXhjcGhvdHZrNg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-square-instagram"></i>
+        </a>
+
+        <a href="https://www.facebook.com/YourPageName" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+
+        <a href="https://www.tiktok.com/@alphalane.logisti?_t=ZN-8zaYNTebzqI&_r=1" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-tiktok"></i>
+        </a>
+</p>
+
+    </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const slides = document.querySelectorAll(".slides img");
+    let slideIndex = 0;
+    let intervalId = null;
+
+    function initializeSlider() {
+        if (slides.length > 0) {
+            slides[slideIndex].classList.add("displaySlide");
+            intervalId = setInterval(nextSlide, 5000);
+        }
+    }
+
+    function showSlide(index) {
+        if (index >= slides.length) {
+            slideIndex = 0;
+        } else if (index < 0) {
+            slideIndex = slides.length - 1;
+        }
+
+        slides.forEach(slide => slide.classList.remove("displaySlide"));
+        slides[slideIndex].classList.add("displaySlide");
+    }
+
+    function prevSlide() {
+        clearInterval(intervalId);
+        slideIndex--;
+        showSlide(slideIndex);
+    }
+
+    function nextSlide() {
+        slideIndex++;
+        showSlide(slideIndex);
+    }
+
+    window.prevSlide = prevSlide;
+    window.nextSlide = nextSlide;
+
+    initializeSlider();
+
+    const toggle = document.getElementById('toggle');
+    const navbar = document.getElementById('navbar');
+
+    if (toggle && navbar) {
+        toggle.addEventListener('click', () => {
+            navbar.classList.toggle('active');
+            toggle.classList.toggle('active');
+        });
+    }
+
+    document.getElementById("contactForm").addEventListener("submit", async function(event) {
+        event.preventDefault();
+        let form = event.target;
+        let status = document.getElementById("formStatus");
+        let submitBtn = form.querySelector(".submitBtn");
+
+        submitBtn.disabled = true;
+        status.textContent = "Sending...";
+
+        try {
+            let response = await fetch(form.action, {
+                method: form.method,
+                body: new FormData(form),
+                headers: { "Accept": "application/json" }
+            });
+
+            if (response.ok) {
+                status.textContent = "✅ Thanks! Your message has been sent.";
+                form.reset();
+            } else {
+                let data = await response.json();
+                status.textContent = data.error || "❌ Oops! Something went wrong.";
+            }
+        } catch (error) {
+            status.textContent = "❌ Network error. Please try again.";
+        }
+
+        submitBtn.disabled = false;
+    });
+});
+</script>
+</body>
+</html>
